@@ -181,4 +181,4 @@ public class Options {
 * **LandManageEvent** - called when a land is managed and an option was changed
 
 ## Other
-all of the other Interfaces (starting with a big I) can be found [here](https://gitlab.com/princeps/LandLord/tree/master/LandLord-api/src/main/java/biz/princeps/landlord/api).
+all of the other Interfaces (starting with a big I) can be found [here](https://github.com/LandlordPlugin/LandLord/tree/master/LandLord-api/src/main/java/biz/princeps/landlord/api).
