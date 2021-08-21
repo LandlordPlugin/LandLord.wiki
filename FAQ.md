@@ -32,8 +32,8 @@ If that doesnt work check out if you have a "landlord.player.limit.x" permission
 Every aspect of this subsystem can be configured in the config.  
 
 ## You can't claim more than -1. OR You can't claim more than 10.
-Please read the config. The config clearly states, that you have to define the hardcap permissions.
-If you want your players to not be able to claim more than 10 lands, give the player the permission landlord.limit.x (where x is the new maximum)
+You have to define the hardcap permissions.
+If you want your players to not be able to claim more than 10 lands, give the player the permission landlord.limit.x (where x is the new maximum). If you want them to claim less than 10 you need to negate the default permission landlord.limit.10 as well.
 
 ## I/My users can't click on the chat
 If you're using Geyser (or similar) to allow bedrock players on your server, you need to switch the confirmation mode to `GUI`, as bedrock doesn't have clickable text components.
