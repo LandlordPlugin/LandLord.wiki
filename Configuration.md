@@ -12,7 +12,7 @@ Choose a custom **StateFlag** _(true/false, allow/deny)_ from the WorldGuard wik
 
     ...
   ```
-- Go down a few lines and add this section, replacing the material and expected default values.
+- Go down a few lines and add this section, replacing the ``flag_id``, the material and the expected default values.
   ```yml
   Manage:
     commands:
@@ -28,7 +28,7 @@ Choose a custom **StateFlag** _(true/false, allow/deny)_ from the WorldGuard wik
     spread-flags:
       ...
   ```
-- Save & open your language file, like ``Landlord/messages/en.yml``. Then check out this section and add the expected title and description.\
+- Save & open your language file, like ``Landlord/messages/en.yml``. Then check out this section and replace the ``flag_id`` and the expected title and description.\
   **WARNING: First letter uppercase is necessary!**
   ```yml
   ...
@@ -56,11 +56,11 @@ Feel free to translate the plugin in the way that suits you best, to use the tra
 
 You can view, copy and modify everything from this page: _[Translations](https://github.com/LandlordPlugin/LandLord/tree/development/LandLord-core/src/main/resources/messages)_.
 
-- In order to use the provided translations, stop your server and open ``Landlord/config.yml``. Then check out this line and replace the value with your language id.
+- In order to use the provided translations, stop your server and open ``Landlord/config.yml``. Then check out this line and replace the value with your language ``id``.
   ```yml
   ...
 
-  language: en
+  language: ``id``
 
   ...
   ```
