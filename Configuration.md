@@ -1,5 +1,7 @@
 # LandLord Configuration & Translations
 
+**Note: please copy lines between ``# BEGIN`` and ``# END`` markers, the rest is only template to help you locating lines and sections!**
+
 ## Implementing Custom Flags
 Choose a custom **StateFlag** _(true/false, allow/deny)_ from the WorldGuard wiki _([WorldGuard flags](https://worldguard.enginehub.org/en/latest/regions/flags/))_, from your own or from another plugin. Memorize its id named ``flag_id``.
 
@@ -8,7 +10,9 @@ Choose a custom **StateFlag** _(true/false, allow/deny)_ from the WorldGuard wik
   Flags:
     ...
 
+    # BEGIN
     - 'flag_id'
+    # END
 
     ...
   ```
@@ -18,12 +22,14 @@ Choose a custom **StateFlag** _(true/false, allow/deny)_ from the WorldGuard wik
     commands:
       ...
 
+    # BEGIN
     flag_id:
       enable: true
       item: REDSTONE
       default:
         friends: true
         everyone: false
+    # END
 
     spread-flags:
       ...
@@ -38,12 +44,14 @@ Choose a custom **StateFlag** _(true/false, allow/deny)_ from the WorldGuard wik
       ...
       invalidArguments: ...
 
+      # BEGIN
       AllowFlag-id:
         title: '&cAllow something'
         description:
           - ' &7Toggle the ability for someone to'
           - ' &7do something'
-    
+      # END
+
     Help:
       ...
   ```
@@ -60,7 +68,9 @@ You can view, copy and modify everything from this page: _[Translations](https:/
   ```yml
   ...
 
+  # BEGIN
   language: ``id``
+  # END
 
   ...
   ```
