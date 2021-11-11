@@ -155,9 +155,14 @@ public interface ILandLord {
     IDelimitationManager getDelimitationManager();
 
     /**
-     * Sets up PrincepsLib. Also sets specific translated messages for princepslib
+     * Sets up PrincepsLib. Also sets specific translated messages for princepslib.
      */
     void setupPrincepsLib();
+
+    /**
+     * Post load PrincepsLib. Also sets specific translated messages for princepslib and initializes commands.
+     */
+    void postloadPrincepsLib();
 
     /**
      * Get the reference to the MobManager.
@@ -166,6 +171,23 @@ public interface ILandLord {
      * @return the mob manager
      */
     IMobManager getMobManager();
+
+    /**
+     * Get the reference to the RegenerationManager.
+     * The RegenerationManager is used to regenerate single chunks.
+     *
+     * @return the regeneration manager
+     */
+    IRegenerationManager getRegenerationManager();
+
+    /**
+     * Get the reference to the MultiTaskManager.
+     * The MultiTaskManager is used to spread load of huge multi tasks and their operations over ticks.
+     *
+     * @return the multi task manager
+     */
+    IMultiTaskManager getMultiTaskManager();
+
 }
 
 public class Options {
@@ -179,6 +201,9 @@ public class Options {
 * **LandUnclaimEvent** - called when a land was unclaimed
 * **PlayerBrokeSecureWorldEvent** - called when a player tried to break something, but was stopped by SecureWorld. Cancelling will allow the break process. 
 * **LandManageEvent** - called when a land is managed and an option was changed
+* **LandChangeEvent** - called when a player changes the land
+* **LandClearEvent** - called when a land is cleared
+* **LandClearInactivityEvent** - called when a player is cleared due to its inactivity
 
 ## Other
 all of the other Interfaces (starting with a big I) can be found [here](https://github.com/LandlordPlugin/LandLord/tree/master/LandLord-api/src/main/java/biz/princeps/landlord/api).
