@@ -21,8 +21,7 @@ Players have per default the permission landlord.limit.10. So you might wanna ne
 * landlord.player.manage.regenerate  
 * landlord.player.manage.setgreet  
 * landlord.player.manage.setfarewell  
-* landlord.player.manage.unclaim  
-* landlord.player.manage.mobspawn  
+* landlord.player.manage.unclaim   
 * landlord.player.manage.friends  
 * landlord.player.manage.mob-spawning  
 * landlord.player.manage.mob-spawning.MOB_TYPE 
