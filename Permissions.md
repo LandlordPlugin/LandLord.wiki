@@ -25,6 +25,7 @@ Players have per default the permission landlord.limit.10. So you might wanna ne
 * landlord.player.manage.mobspawn  
 * landlord.player.manage.friends  
 * landlord.player.manage.mob-spawning  
+* landlord.player.manage.mob-spawning.MOB_TYPE 
 * landlord.player.manage.damage-animals  
 * landlord.player.manage.ride  
 * landlord.player.manage.frosted-ice-form  
