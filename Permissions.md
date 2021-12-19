@@ -2,8 +2,13 @@ Permissions
 ===========
 
 **General Player permissions:**  
-* landlord.player.own  
+* landlord.player.own
+* landlord.player.multiaddfriend
+* landlord.player.multiremovefriend
+* landlord.player.multilist
+* landlord.player.multimanage
 * landlord.player.unclaim  
+* landlord.player.multiunclaim
 * landlord.player.map  
 * landlord.player.borders  
 * landlord.player.info  
