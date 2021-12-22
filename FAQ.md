@@ -1,24 +1,22 @@
 # Frequently asked questions
 
-## LandLord doesnt work. 
+## LandLord doesn't work. 
 ![alt text](https://cdn.discordapp.com/attachments/432500210745475072/518820404010156071/unknown.png)  
 ### Checklists:  
 #### 1.13.2 and newer:
-1. Have you downloaded LandLord-latest.jar from the [official build server](https://gitlab.com/princeps/LandLord/-/packages)?
+1. Have you downloaded LandLord-latest.jar from the [official build server](https://eldonexus.de/service/rest/v1/search/assets/download?sort=version&direction=desc&&repository=maven-releases&maven.groupId=biz.princeps&maven.artifactId=landlord-latest&maven.classifier=all)?
 2. Are you using the newest version of spigot/paper 1.13.2/1.14.x/1.15.x? Avoid unofficial sources. BuildTools is the only reliable source.
 3. Are you using [beta worldguard](http://builds.enginehub.org/job/worldguard?branch=master)?
 4. Are you using [beta worldedit](http://builds.enginehub.org/job/worldedit?branch=master)?
-5. Are you using ProtocolLib >= 4.4.0?
-6. Check 1.-5. again
+6. Check 1.- 4. again
 7. Reach out to the team via spigot forum or discord.
 #### 1.12.2:
-1. Have you downloaded LandLord-legacy.jar from the [official build server](https://gitlab.com/princeps/LandLord/-/packages)?
+1. Have you downloaded LandLord-legacy.jar from the [official build server](https://eldonexus.de/service/rest/v1/search/assets/download?sort=version&direction=desc&q=SNAPSHOT&maven.groupId=biz.princeps&maven.artifactId=landlord-legacy&maven.classifier=all)?
 2. Are you using the newest version of spigot 1.12.2? Avoid unofficial sources. BuildTools is the only reliable source.
 3. Are you using [worldguard 6.2.2](https://dev.bukkit.org/projects/worldguard/files)?
-4. Are you using [worldedit 6.1.9](https://dev.bukkit.org/projects/worldedit/files)?
-5. Are you using ProtocolLib >= 4.4.0?
-6. Check 1.-5. again
-7. Reach out to the team via spigot forum or discord.
+4. Are you using [worldedit 6.1.9](https://dev.bukkit.org/projects/worldedit/
+5. Check 1.- 4. again
+6. Reach out to the team via spigot forum or discord.
 
 ## My worldname contains a space or any other special characters
 Please rename your world.
@@ -78,6 +76,7 @@ Don't do that. I'm usually not very forthcoming to laziness, so please do your h
 If however you are certain that its a bug within landlord please add as much information as possible (version numbers, steps to reproduce, other plugins, landlord config...). Even if the solution is easy, I will reply to you and I will give you a solution, if the problem concerns landlord or is not already answered in this FAQ.
 
 ## Hows Landlord financed?
-Its not. Most of the code in this repo was written since Jul'17 only by me (Spatium). Hundreds of hours went into this project, constantly trying to improve.  
-If you are enjoying landlord, please consider to [donate](https://www.paypal.me/SpatiumPrinceps/5) me a few gummy bears or specialists books. You don't pay for the plugin or the support for it, but consider it as a token of appreciation for all the free work, that went into this project.  
+Its not. Most of the code in this repo was written since Jul'17 only by Spatium. Hundreds of hours went into this project, constantly trying to improve.  
+In September 2020 SirYwell, Hadde overtook landlord as the new maintainers. They ensure that everything is working on all versions and keep the project alive together with Aurelien as a Developer.
+If you are enjoying landlord, please consider to [donate](https://www.paypal.me/Hadde/5) us a few gummy bears or specialists books. You don't pay for the plugin or the support for it, but consider it as a token of appreciation for all the free work, that went into this project.  
 Also take a look at [Landlord-Dynmap](https://www.spigotmc.org/resources/landlord-dynmap.63197/) in case you fancy something in return for your donation.
