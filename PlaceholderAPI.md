@@ -10,7 +10,7 @@ The amount of claimed lands
 The amount of purchased claims
 * **landlord_remaining_claims**
 Remaining claims. Difference between owned_lands and claims
-***%landlord_current_land_owner%**   
+* **%landlord_current_land_owner%**   
 Owner of the current land
 * **%landlord_current_land_members%**  
 Members of the current land
@@ -22,7 +22,7 @@ Price of the next land which will be purchased. Doesn't add the currency behind 
 Amount which will be given when this land will be sold. Doesn't add the currency behind the string: its just a double like "12.2" and not "12.2 dollars".
 * **%landlord_max_claim_permission%** 
 Number of the permission, which indicates the amount of possible claims
-* **%landlord_remainingFreeLands%**
+* **%landlord_remaining_free_lands%**
 Number of free claims a user can still claim.
 
 ## Regarding featherboard. 
