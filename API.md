@@ -1,19 +1,38 @@
 # LandLord Developer API
 
-## Maven
-```xml
+## Dependency
+![Sonatype Nexus (Releases)](https://img.shields.io/nexus/maven-releases/biz.princeps/landlord-api?label=Release&logo=Release&server=https%3A%2F%2Feldonexus.de&style=for-the-badge)
+![Sonatype Nexus (Development)](https://img.shields.io/nexus/maven-dev/biz.princeps/landlord-api?label=DEV&logo=Release&server=https%3A%2F%2Feldonexus.de&style=for-the-badge)
+![Sonatype Nexus (Snapshots)](https://img.shields.io/nexus/s/biz.princeps/landlord-core?color=orange&label=Snapshot&server=https%3A%2F%2Feldonexus.de&style=for-the-badge)
+
+
+If you want to use landlord as a dependency you can these.\
+Make sure to replace the version with the release version from above.
+### Gradle
+``` kotlin
+repositories {
+    maven { url = uri("https://eldonexus.de/repository/maven-releases") }
+}
+
+dependencies {
+    implementation("biz.princeps", "landlord-core", "{version}")
+}
+```
+
+### Maven
+``` xml
 <repository>
-  <id>gitlab-maven</id>
-  <url>https://gitlab.com/api/v4/projects/6801239/packages/maven</url>
+    <id>EldoNexus</id>
+    <url>https://eldonexus.de/repository/maven-releases/</url>
 </repository>
 
 <dependency>
-  <groupId>biz.princeps</groupId>
-  <artifactId>LandLord-api</artifactId>
-  <version>4.0.6</version>
-  <scope>provided</scope>
+    <groupId>biz.princeps</groupId>
+    <artifactId>landlord-core</artifactId>
+    <version>{version}</version>
 </dependency>
 ```
+
 
 ## Notes: How's landlord working internally?
 LandLord itself doesnt store any lands. Weird, isnt it? All lands are stored via worldguard. That basically means, LandLord is just a fancy wrapper around worldguard with a shitton of extra functions.  
