@@ -11,7 +11,7 @@ Make sure to replace the version with the release version from above.
 ### Gradle
 ``` kotlin
 repositories {
-    maven { url = uri("https://eldonexus.de/repository/maven-releases") }
+    maven { url = uri("https://eldonexus.de/repository/maven-public") }
 }
 
 dependencies {
